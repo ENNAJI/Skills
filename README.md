@@ -1,5 +1,7 @@
 # Skills — analyse de brevets et d'articles scientifiques
 
+*[English version](README.en.md)* — les skills en anglais sont dans `en/` (`./installer.sh --en`).
+
 Panoplie de *skills* pour [Claude Code](https://claude.com/claude-code), en français, rangés par métier. Chaque skill est un dossier contenant un `SKILL.md` (méthode, grilles, sorties attendues) et parfois des scripts Python sans dépendance (bibliothèque standard) qui interrogent des sources **gratuites et sans clé** (OpenAlex, arXiv, Crossref, liens Espacenet / Google Patents / Lens).
 
 ## Propriété intellectuelle — `propriete-intellectuelle/`
